@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Axios JS Example</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+<button onclick="getData()">Get Data</button>
+
+<script>
+  function getData() {
+    axios.get('https://jsonplaceholder.typicode.com/posts/1')
+      .then(function (response) {
+        console.log(response.data);
+        alert("Title: " + response.data.title);
+      })
+      .catch(function (error) {
+        console.log(error);
+      });
+  }
+</script>
+
+</body>
+</html>
